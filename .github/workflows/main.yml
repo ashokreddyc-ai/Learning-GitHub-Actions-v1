@@ -59,3 +59,5 @@ jobs:
           pwd
           ls -ltr
           cat myartifact.txt
+      - name: step for pr demo
+        run: exit1
